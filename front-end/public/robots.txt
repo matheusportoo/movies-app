@@ -1,3 +1,21 @@
 # https://www.robotstxt.org/robotstxt.html
+# Block aggressive AI and SEO crawlers while keeping standard search engines allowed
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: CCBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Bytespider
+User-agent: PerplexityBot
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: Applebot-Extended
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+Disallow: /
+
 User-agent: *
-Disallow:
+Allow: /
